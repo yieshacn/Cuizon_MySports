@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Sports</string>
+    <string name="home">Home</string>
+    <string name="account">Account</string>
+    <string name="profile">Profile</string>
+    <string name="sports">My Sports</string>
+    <string name="basketball">Basketball</string>
+    <string name="football">Football</string>
+    <string name="tennis">Tennis</string>
+</resources>
+

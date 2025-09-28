@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.mysports.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Account Fragment -->
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.mysports.AccountFragment"
+        android:label="@string/account"
+        tools:layout="@layout/fragment_account" />
+
+    <!-- Profile Fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.mysports.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Sports Fragment (Main "My Sports" page) -->
+    <fragment
+        android:id="@+id/sportsFragment"
+        android:name="com.mysports.SportsFragment"
+        android:label="@string/sports"
+        tools:layout="@layout/fragment_sports">
+
+        <!-- Nested Sports Pages -->
+        <action
+            android:id="@+id/action_sportsFragment_to_basketballFragment"
+            app:destination="@id/basketballFragment" />
+        <action
+            android:id="@+id/action_sportsFragment_to_footballFragment"
+            app:destination="@id/footballFragment" />
+        <action
+            android:id="@+id/action_sportsFragment_to_tennisFragment"
+            app:destination="@id/tennisFragment" />
+    </fragment>
+
+    <!-- Basketball Fragment -->
+    <fragment
+        android:id="@+id/basketballFragment"
+        android:name="com.mysports.BasketballFragment"
+        android:label="@string/basketball"
+        tools:layout="@layout/fragment_basketball" />
+
+    <!-- Football Fragment -->
+    <fragment
+        android:id="@+id/footballFragment"
+        android:name="com.mysports.FootballFragment"
+        android:label="@string/football"
+        tools:layout="@layout/fragment_football" />
+
+    <!-- Tennis Fragment -->
+    <fragment
+        android:id="@+id/tennisFragment"
+        android:name="com.mysports.TennisFragment"
+        android:label="@string/tennis"
+        tools:layout="@layout/fragment_tennis" />
+
+</navigation>

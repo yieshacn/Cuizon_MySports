@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_active">#6200EE</color> <!-- Active tab -->
+    <color name="gray_inactive">#808080</color> <!-- Inactive tab -->
+</resources>
